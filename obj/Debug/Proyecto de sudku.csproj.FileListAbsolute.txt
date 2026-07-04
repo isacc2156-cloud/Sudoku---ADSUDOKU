@@ -1,0 +1,202 @@
+C:\Users\USER\source\repos\Proyecto de sudku\bin\Debug\Proyecto de sudku.exe.config
+C:\Users\USER\source\repos\Proyecto de sudku\bin\Debug\Proyecto de sudku.exe
+C:\Users\USER\source\repos\Proyecto de sudku\bin\Debug\Proyecto de sudku.pdb
+C:\Users\USER\source\repos\Proyecto de sudku\obj\Debug\Proyecto de sudku.csproj.AssemblyReference.cache
+C:\Users\USER\source\repos\Proyecto de sudku\obj\Debug\Proyecto_de_sudku.Form1.resources
+C:\Users\USER\source\repos\Proyecto de sudku\obj\Debug\Proyecto_de_sudku.Form2.resources
+C:\Users\USER\source\repos\Proyecto de sudku\obj\Debug\Proyecto_de_sudku.Properties.Resources.resources
+C:\Users\USER\source\repos\Proyecto de sudku\obj\Debug\Proyecto de sudku.csproj.GenerateResource.cache
+C:\Users\USER\source\repos\Proyecto de sudku\obj\Debug\Proyecto de sudku.csproj.CoreCompileInputs.cache
+C:\Users\USER\source\repos\Proyecto de sudku\obj\Debug\Proyecto de sudku.exe
+C:\Users\USER\source\repos\Proyecto de sudku\obj\Debug\Proyecto de sudku.pdb
+C:\Users\USER\source\repos\Proyecto de sudku\obj\Debug\Proyecto de sudku.exe.config
+C:\Users\USER\source\repos\Proyecto de sudku\obj\Debug\Proyecto_de_sudku.Form3.resources
+C:\Users\USER\source\repos\Proyecto de sudku\obj\Debug\Proyecto_de_sudku.Form4.resources
+D:\Nueva carpeta isacc\Trimestre 4 actividades\Maristela actividades\PPROYECTO SUDOKU\Proyecto de sudku\bin\Debug\Proyecto de sudku.exe.config
+D:\Nueva carpeta isacc\Trimestre 4 actividades\Maristela actividades\PPROYECTO SUDOKU\Proyecto de sudku\bin\Debug\Proyecto de sudku.exe
+D:\Nueva carpeta isacc\Trimestre 4 actividades\Maristela actividades\PPROYECTO SUDOKU\Proyecto de sudku\bin\Debug\Proyecto de sudku.pdb
+D:\Nueva carpeta isacc\Trimestre 4 actividades\Maristela actividades\PPROYECTO SUDOKU\Proyecto de sudku\obj\Debug\Proyecto de sudku.csproj.AssemblyReference.cache
+D:\Nueva carpeta isacc\Trimestre 4 actividades\Maristela actividades\PPROYECTO SUDOKU\Proyecto de sudku\obj\Debug\Proyecto de sudku.exe.config
+D:\Nueva carpeta isacc\Trimestre 4 actividades\Maristela actividades\PPROYECTO SUDOKU\Proyecto de sudku\obj\Debug\Proyecto_de_sudku.Form1.resources
+D:\Nueva carpeta isacc\Trimestre 4 actividades\Maristela actividades\PPROYECTO SUDOKU\Proyecto de sudku\obj\Debug\Proyecto_de_sudku.Form2.resources
+D:\Nueva carpeta isacc\Trimestre 4 actividades\Maristela actividades\PPROYECTO SUDOKU\Proyecto de sudku\obj\Debug\Proyecto_de_sudku.Form3.resources
+D:\Nueva carpeta isacc\Trimestre 4 actividades\Maristela actividades\PPROYECTO SUDOKU\Proyecto de sudku\obj\Debug\Proyecto_de_sudku.Form4.resources
+D:\Nueva carpeta isacc\Trimestre 4 actividades\Maristela actividades\PPROYECTO SUDOKU\Proyecto de sudku\obj\Debug\Proyecto_de_sudku.Properties.Resources.resources
+D:\Nueva carpeta isacc\Trimestre 4 actividades\Maristela actividades\PPROYECTO SUDOKU\Proyecto de sudku\obj\Debug\Proyecto de sudku.csproj.GenerateResource.cache
+D:\Nueva carpeta isacc\Trimestre 4 actividades\Maristela actividades\PPROYECTO SUDOKU\Proyecto de sudku\obj\Debug\Proyecto de sudku.csproj.CoreCompileInputs.cache
+D:\Nueva carpeta isacc\Trimestre 4 actividades\Maristela actividades\PPROYECTO SUDOKU\Proyecto de sudku\obj\Debug\Proyecto de sudku.exe
+D:\Nueva carpeta isacc\Trimestre 4 actividades\Maristela actividades\PPROYECTO SUDOKU\Proyecto de sudku\obj\Debug\Proyecto de sudku.pdb
+E:\Nueva carpeta isacc\Trimestre 4 actividades\Maristela actividades\PPROYECTO SUDOKU\Proyecto de sudku\bin\Debug\Proyecto de sudku.exe.config
+E:\Nueva carpeta isacc\Trimestre 4 actividades\Maristela actividades\PPROYECTO SUDOKU\Proyecto de sudku\bin\Debug\Proyecto de sudku.exe
+E:\Nueva carpeta isacc\Trimestre 4 actividades\Maristela actividades\PPROYECTO SUDOKU\Proyecto de sudku\bin\Debug\Proyecto de sudku.pdb
+E:\Nueva carpeta isacc\Trimestre 4 actividades\Maristela actividades\PPROYECTO SUDOKU\Proyecto de sudku\obj\Debug\Proyecto de sudku.csproj.AssemblyReference.cache
+E:\Nueva carpeta isacc\Trimestre 4 actividades\Maristela actividades\PPROYECTO SUDOKU\Proyecto de sudku\obj\Debug\Proyecto_de_sudku.Form1.resources
+E:\Nueva carpeta isacc\Trimestre 4 actividades\Maristela actividades\PPROYECTO SUDOKU\Proyecto de sudku\obj\Debug\Proyecto_de_sudku.Form2.resources
+E:\Nueva carpeta isacc\Trimestre 4 actividades\Maristela actividades\PPROYECTO SUDOKU\Proyecto de sudku\obj\Debug\Proyecto_de_sudku.Form3.resources
+E:\Nueva carpeta isacc\Trimestre 4 actividades\Maristela actividades\PPROYECTO SUDOKU\Proyecto de sudku\obj\Debug\Proyecto_de_sudku.Form4.resources
+E:\Nueva carpeta isacc\Trimestre 4 actividades\Maristela actividades\PPROYECTO SUDOKU\Proyecto de sudku\obj\Debug\Proyecto_de_sudku.Properties.Resources.resources
+E:\Nueva carpeta isacc\Trimestre 4 actividades\Maristela actividades\PPROYECTO SUDOKU\Proyecto de sudku\obj\Debug\Proyecto de sudku.csproj.GenerateResource.cache
+E:\Nueva carpeta isacc\Trimestre 4 actividades\Maristela actividades\PPROYECTO SUDOKU\Proyecto de sudku\obj\Debug\Proyecto de sudku.csproj.CoreCompileInputs.cache
+E:\Nueva carpeta isacc\Trimestre 4 actividades\Maristela actividades\PPROYECTO SUDOKU\Proyecto de sudku\obj\Debug\Proyecto de sudku.exe
+E:\Nueva carpeta isacc\Trimestre 4 actividades\Maristela actividades\PPROYECTO SUDOKU\Proyecto de sudku\obj\Debug\Proyecto de sudku.pdb
+D:\Nueva carpeta isacc\Trimestre 4 actividades\Maristela actividades\PPROYECTO SUDOKU\Proyecto de sudku\obj\Debug\Proyecto_de_sudku.Form5.resources
+C:\Users\Isacc\Documents\Proyecto de sudku\bin\Debug\Proyecto de sudku.exe.config
+C:\Users\Isacc\Documents\Proyecto de sudku\bin\Debug\Proyecto de sudku.exe
+C:\Users\Isacc\Documents\Proyecto de sudku\bin\Debug\Proyecto de sudku.pdb
+C:\Users\Isacc\Documents\Proyecto de sudku\obj\Debug\Proyecto de sudku.csproj.AssemblyReference.cache
+C:\Users\Isacc\Documents\Proyecto de sudku\obj\Debug\Proyecto de sudku.exe.config
+C:\Users\Isacc\Documents\Proyecto de sudku\obj\Debug\Proyecto_de_sudku.Form1.resources
+C:\Users\Isacc\Documents\Proyecto de sudku\obj\Debug\Proyecto_de_sudku.Form2.resources
+C:\Users\Isacc\Documents\Proyecto de sudku\obj\Debug\Proyecto_de_sudku.Form3.resources
+C:\Users\Isacc\Documents\Proyecto de sudku\obj\Debug\Proyecto_de_sudku.Form4.resources
+C:\Users\Isacc\Documents\Proyecto de sudku\obj\Debug\Proyecto_de_sudku.Form5.resources
+C:\Users\Isacc\Documents\Proyecto de sudku\obj\Debug\Proyecto_de_sudku.Form6.resources
+C:\Users\Isacc\Documents\Proyecto de sudku\obj\Debug\Proyecto_de_sudku.Properties.Resources.resources
+C:\Users\Isacc\Documents\Proyecto de sudku\obj\Debug\Proyecto de sudku.csproj.GenerateResource.cache
+C:\Users\Isacc\Documents\Proyecto de sudku\obj\Debug\Proyecto de sudku.csproj.CoreCompileInputs.cache
+C:\Users\Isacc\Documents\Proyecto de sudku\obj\Debug\Proyecto de sudku.exe
+C:\Users\Isacc\Documents\Proyecto de sudku\obj\Debug\Proyecto de sudku.pdb
+D:\sudoku proyect\Proyecto de sudku\bin\Debug\Proyecto de sudku.exe.config
+D:\sudoku proyect\Proyecto de sudku\bin\Debug\Proyecto de sudku.exe
+D:\sudoku proyect\Proyecto de sudku\bin\Debug\Proyecto de sudku.pdb
+D:\sudoku proyect\Proyecto de sudku\obj\Debug\Proyecto de sudku.csproj.AssemblyReference.cache
+D:\sudoku proyect\Proyecto de sudku\obj\Debug\Proyecto de sudku.exe.config
+D:\sudoku proyect\Proyecto de sudku\obj\Debug\Proyecto_de_sudku.Form1.resources
+D:\sudoku proyect\Proyecto de sudku\obj\Debug\Proyecto_de_sudku.Form2.resources
+D:\sudoku proyect\Proyecto de sudku\obj\Debug\Proyecto_de_sudku.Form3.resources
+D:\sudoku proyect\Proyecto de sudku\obj\Debug\Proyecto_de_sudku.Form4.resources
+D:\sudoku proyect\Proyecto de sudku\obj\Debug\Proyecto_de_sudku.Form5.resources
+D:\sudoku proyect\Proyecto de sudku\obj\Debug\Proyecto_de_sudku.Form6.resources
+D:\sudoku proyect\Proyecto de sudku\obj\Debug\Proyecto_de_sudku.Properties.Resources.resources
+D:\sudoku proyect\Proyecto de sudku\obj\Debug\Proyecto de sudku.csproj.GenerateResource.cache
+D:\sudoku proyect\Proyecto de sudku\obj\Debug\Proyecto de sudku.csproj.CoreCompileInputs.cache
+D:\sudoku proyect\Proyecto de sudku\obj\Debug\Proyecto de sudku.exe
+D:\sudoku proyect\Proyecto de sudku\obj\Debug\Proyecto de sudku.pdb
+C:\Users\USER\Downloads\Proyecto de sudku\Proyecto de sudku\bin\Debug\Proyecto de sudku.exe.config
+C:\Users\USER\Downloads\Proyecto de sudku\Proyecto de sudku\bin\Debug\Proyecto de sudku.exe
+C:\Users\USER\Downloads\Proyecto de sudku\Proyecto de sudku\bin\Debug\Proyecto de sudku.pdb
+C:\Users\USER\Downloads\Proyecto de sudku\Proyecto de sudku\obj\Debug\Proyecto de sudku.csproj.AssemblyReference.cache
+C:\Users\USER\Downloads\Proyecto de sudku\Proyecto de sudku\obj\Debug\Proyecto_de_sudku.Form1.resources
+C:\Users\USER\Downloads\Proyecto de sudku\Proyecto de sudku\obj\Debug\Proyecto_de_sudku.Form2.resources
+C:\Users\USER\Downloads\Proyecto de sudku\Proyecto de sudku\obj\Debug\Proyecto_de_sudku.Form3.resources
+C:\Users\USER\Downloads\Proyecto de sudku\Proyecto de sudku\obj\Debug\Proyecto_de_sudku.Form4.resources
+C:\Users\USER\Downloads\Proyecto de sudku\Proyecto de sudku\obj\Debug\Proyecto_de_sudku.Form5.resources
+C:\Users\USER\Downloads\Proyecto de sudku\Proyecto de sudku\obj\Debug\Proyecto_de_sudku.Form6.resources
+C:\Users\USER\Downloads\Proyecto de sudku\Proyecto de sudku\obj\Debug\Proyecto_de_sudku.Properties.Resources.resources
+C:\Users\USER\Downloads\Proyecto de sudku\Proyecto de sudku\obj\Debug\Proyecto de sudku.csproj.GenerateResource.cache
+C:\Users\USER\Downloads\Proyecto de sudku\Proyecto de sudku\obj\Debug\Proyecto de sudku.csproj.CoreCompileInputs.cache
+C:\Users\USER\Downloads\Proyecto de sudku\Proyecto de sudku\obj\Debug\Proyecto de sudku.exe
+C:\Users\USER\Downloads\Proyecto de sudku\Proyecto de sudku\obj\Debug\Proyecto de sudku.pdb
+D:\sudoku proyect\ultima vs hecha por roberto\Proyecto de sudku\Proyecto de sudku\bin\Debug\Proyecto de sudku.exe.config
+D:\sudoku proyect\ultima vs hecha por roberto\Proyecto de sudku\Proyecto de sudku\bin\Debug\Proyecto de sudku.exe
+D:\sudoku proyect\ultima vs hecha por roberto\Proyecto de sudku\Proyecto de sudku\bin\Debug\Proyecto de sudku.pdb
+D:\sudoku proyect\ultima vs hecha por roberto\Proyecto de sudku\Proyecto de sudku\obj\Debug\Proyecto de sudku.csproj.AssemblyReference.cache
+D:\sudoku proyect\ultima vs hecha por roberto\Proyecto de sudku\Proyecto de sudku\obj\Debug\Proyecto_de_sudku.Form1.resources
+D:\sudoku proyect\ultima vs hecha por roberto\Proyecto de sudku\Proyecto de sudku\obj\Debug\Proyecto_de_sudku.Form2.resources
+D:\sudoku proyect\ultima vs hecha por roberto\Proyecto de sudku\Proyecto de sudku\obj\Debug\Proyecto_de_sudku.Form3.resources
+D:\sudoku proyect\ultima vs hecha por roberto\Proyecto de sudku\Proyecto de sudku\obj\Debug\Proyecto_de_sudku.Form4.resources
+D:\sudoku proyect\ultima vs hecha por roberto\Proyecto de sudku\Proyecto de sudku\obj\Debug\Proyecto_de_sudku.Form5.resources
+D:\sudoku proyect\ultima vs hecha por roberto\Proyecto de sudku\Proyecto de sudku\obj\Debug\Proyecto_de_sudku.Form6.resources
+D:\sudoku proyect\ultima vs hecha por roberto\Proyecto de sudku\Proyecto de sudku\obj\Debug\Proyecto_de_sudku.Properties.Resources.resources
+D:\sudoku proyect\ultima vs hecha por roberto\Proyecto de sudku\Proyecto de sudku\obj\Debug\Proyecto de sudku.csproj.GenerateResource.cache
+D:\sudoku proyect\ultima vs hecha por roberto\Proyecto de sudku\Proyecto de sudku\obj\Debug\Proyecto de sudku.csproj.CoreCompileInputs.cache
+D:\sudoku proyect\ultima vs hecha por roberto\Proyecto de sudku\Proyecto de sudku\obj\Debug\Proyecto de sudku.exe
+D:\sudoku proyect\ultima vs hecha por roberto\Proyecto de sudku\Proyecto de sudku\obj\Debug\Proyecto de sudku.pdb
+D:\sudoku proyect\ultima vs hecha por roberto\Proyecto de sudku\Proyecto de sudku\bin\Debug\.wav
+D:\sudoku proyect\ultima vs hecha por roberto\Proyecto de sudku\Proyecto de sudku\bin\Debug\SadTrumpet.wav.wav
+D:\sudoku proyect\ultima vs hecha por roberto\Proyecto de sudku\Proyecto de sudku\bin\Debug\Victoria.wav.wav
+D:\sudoku proyect\ultima vs hecha por roberto\Proyecto de sudku\Proyecto de sudku\bin\Debug\paper.wav.wav
+D:\sudoku proyect\ultima vs hecha por roberto\Proyecto de sudku\Proyecto de sudku\obj\Debug\Proyecto_de_sudku.Form7.resources
+E:\sudoku proyect\ultima vs hecha por roberto\Proyecto de sudku\Proyecto de sudku\bin\Debug\.wav
+E:\sudoku proyect\ultima vs hecha por roberto\Proyecto de sudku\Proyecto de sudku\bin\Debug\paper.wav.wav
+E:\sudoku proyect\ultima vs hecha por roberto\Proyecto de sudku\Proyecto de sudku\bin\Debug\SadTrumpet.wav.wav
+E:\sudoku proyect\ultima vs hecha por roberto\Proyecto de sudku\Proyecto de sudku\bin\Debug\Victoria.wav.wav
+E:\sudoku proyect\ultima vs hecha por roberto\Proyecto de sudku\Proyecto de sudku\bin\Debug\Proyecto de sudku.exe.config
+E:\sudoku proyect\ultima vs hecha por roberto\Proyecto de sudku\Proyecto de sudku\bin\Debug\Proyecto de sudku.exe
+E:\sudoku proyect\ultima vs hecha por roberto\Proyecto de sudku\Proyecto de sudku\bin\Debug\Proyecto de sudku.pdb
+E:\sudoku proyect\ultima vs hecha por roberto\Proyecto de sudku\Proyecto de sudku\obj\Debug\Proyecto de sudku.csproj.AssemblyReference.cache
+E:\sudoku proyect\ultima vs hecha por roberto\Proyecto de sudku\Proyecto de sudku\obj\Debug\Proyecto_de_sudku.Form1.resources
+E:\sudoku proyect\ultima vs hecha por roberto\Proyecto de sudku\Proyecto de sudku\obj\Debug\Proyecto_de_sudku.Form2.resources
+E:\sudoku proyect\ultima vs hecha por roberto\Proyecto de sudku\Proyecto de sudku\obj\Debug\Proyecto_de_sudku.Form3.resources
+E:\sudoku proyect\ultima vs hecha por roberto\Proyecto de sudku\Proyecto de sudku\obj\Debug\Proyecto_de_sudku.Form4.resources
+E:\sudoku proyect\ultima vs hecha por roberto\Proyecto de sudku\Proyecto de sudku\obj\Debug\Proyecto_de_sudku.Form5.resources
+E:\sudoku proyect\ultima vs hecha por roberto\Proyecto de sudku\Proyecto de sudku\obj\Debug\Proyecto_de_sudku.Form6.resources
+E:\sudoku proyect\ultima vs hecha por roberto\Proyecto de sudku\Proyecto de sudku\obj\Debug\Proyecto_de_sudku.Form7.resources
+E:\sudoku proyect\ultima vs hecha por roberto\Proyecto de sudku\Proyecto de sudku\obj\Debug\Proyecto_de_sudku.Properties.Resources.resources
+E:\sudoku proyect\ultima vs hecha por roberto\Proyecto de sudku\Proyecto de sudku\obj\Debug\Proyecto de sudku.csproj.GenerateResource.cache
+E:\sudoku proyect\ultima vs hecha por roberto\Proyecto de sudku\Proyecto de sudku\obj\Debug\Proyecto de sudku.csproj.CoreCompileInputs.cache
+E:\sudoku proyect\ultima vs hecha por roberto\Proyecto de sudku\Proyecto de sudku\obj\Debug\Proyecto de sudku.exe
+E:\sudoku proyect\ultima vs hecha por roberto\Proyecto de sudku\Proyecto de sudku\obj\Debug\Proyecto de sudku.pdb
+E:\sudoku proyect\ultima vs hecha por roberto\Proyecto de sudku\Proyecto de sudku\obj\Debug\Proyecto de sudku.exe.config
+D:\sudoku proyect\ultima vs hecha por roberto\Proyecto de sudku\Proyecto de sudku\obj\Debug\Proyecto_de_sudku.Form8.resources
+C:\Users\DALES\Downloads\Sudoku.Falta.Puntuación\Proyecto de sudku\bin\Debug\.wav
+C:\Users\DALES\Downloads\Sudoku.Falta.Puntuación\Proyecto de sudku\bin\Debug\paper.wav.wav
+C:\Users\DALES\Downloads\Sudoku.Falta.Puntuación\Proyecto de sudku\bin\Debug\SadTrumpet.wav.wav
+C:\Users\DALES\Downloads\Sudoku.Falta.Puntuación\Proyecto de sudku\bin\Debug\Victoria.wav.wav
+C:\Users\DALES\Downloads\Sudoku.Falta.Puntuación\Proyecto de sudku\bin\Debug\Proyecto de sudku.exe.config
+C:\Users\DALES\Downloads\Sudoku.Falta.Puntuación\Proyecto de sudku\bin\Debug\Proyecto de sudku.exe
+C:\Users\DALES\Downloads\Sudoku.Falta.Puntuación\Proyecto de sudku\bin\Debug\Proyecto de sudku.pdb
+C:\Users\DALES\Downloads\Sudoku.Falta.Puntuación\Proyecto de sudku\obj\Debug\Proyecto de sudku.csproj.AssemblyReference.cache
+C:\Users\DALES\Downloads\Sudoku.Falta.Puntuación\Proyecto de sudku\obj\Debug\Proyecto de sudku.exe.config
+C:\Users\DALES\Downloads\Sudoku.Falta.Puntuación\Proyecto de sudku\obj\Debug\Proyecto_de_sudku.Form1.resources
+C:\Users\DALES\Downloads\Sudoku.Falta.Puntuación\Proyecto de sudku\obj\Debug\Proyecto_de_sudku.Form2.resources
+C:\Users\DALES\Downloads\Sudoku.Falta.Puntuación\Proyecto de sudku\obj\Debug\Proyecto_de_sudku.Form3.resources
+C:\Users\DALES\Downloads\Sudoku.Falta.Puntuación\Proyecto de sudku\obj\Debug\Proyecto_de_sudku.Form4.resources
+C:\Users\DALES\Downloads\Sudoku.Falta.Puntuación\Proyecto de sudku\obj\Debug\Proyecto_de_sudku.Form5.resources
+C:\Users\DALES\Downloads\Sudoku.Falta.Puntuación\Proyecto de sudku\obj\Debug\Proyecto_de_sudku.Form6.resources
+C:\Users\DALES\Downloads\Sudoku.Falta.Puntuación\Proyecto de sudku\obj\Debug\Proyecto_de_sudku.Form7.resources
+C:\Users\DALES\Downloads\Sudoku.Falta.Puntuación\Proyecto de sudku\obj\Debug\Proyecto_de_sudku.Properties.Resources.resources
+C:\Users\DALES\Downloads\Sudoku.Falta.Puntuación\Proyecto de sudku\obj\Debug\Proyecto de sudku.csproj.GenerateResource.cache
+C:\Users\DALES\Downloads\Sudoku.Falta.Puntuación\Proyecto de sudku\obj\Debug\Proyecto de sudku.csproj.CoreCompileInputs.cache
+C:\Users\DALES\Downloads\Sudoku.Falta.Puntuación\Proyecto de sudku\obj\Debug\Proyecto de sudku.exe
+C:\Users\DALES\Downloads\Sudoku.Falta.Puntuación\Proyecto de sudku\obj\Debug\Proyecto de sudku.pdb
+C:\Users\Isacc\Desktop\ \Adsudoku\Sudoku.Falta.Puntuación\Proyecto de sudku\bin\Debug\.wav
+C:\Users\Isacc\Desktop\ \Adsudoku\Sudoku.Falta.Puntuación\Proyecto de sudku\bin\Debug\paper.wav.wav
+C:\Users\Isacc\Desktop\ \Adsudoku\Sudoku.Falta.Puntuación\Proyecto de sudku\bin\Debug\SadTrumpet.wav.wav
+C:\Users\Isacc\Desktop\ \Adsudoku\Sudoku.Falta.Puntuación\Proyecto de sudku\bin\Debug\Victoria.wav.wav
+C:\Users\Isacc\Desktop\ \Adsudoku\Sudoku.Falta.Puntuación\Proyecto de sudku\bin\Debug\Proyecto de sudku.exe.config
+C:\Users\Isacc\Desktop\ \Adsudoku\Sudoku.Falta.Puntuación\Proyecto de sudku\bin\Debug\Proyecto de sudku.exe
+C:\Users\Isacc\Desktop\ \Adsudoku\Sudoku.Falta.Puntuación\Proyecto de sudku\bin\Debug\Proyecto de sudku.pdb
+C:\Users\Isacc\Desktop\ \Adsudoku\Sudoku.Falta.Puntuación\Proyecto de sudku\obj\Debug\Proyecto de sudku.csproj.AssemblyReference.cache
+C:\Users\Isacc\Desktop\ \Adsudoku\Sudoku.Falta.Puntuación\Proyecto de sudku\obj\Debug\Proyecto de sudku.exe.config
+C:\Users\Isacc\Desktop\ \Adsudoku\Sudoku.Falta.Puntuación\Proyecto de sudku\obj\Debug\Proyecto_de_sudku.Form1.resources
+C:\Users\Isacc\Desktop\ \Adsudoku\Sudoku.Falta.Puntuación\Proyecto de sudku\obj\Debug\Proyecto_de_sudku.Form2.resources
+C:\Users\Isacc\Desktop\ \Adsudoku\Sudoku.Falta.Puntuación\Proyecto de sudku\obj\Debug\Proyecto_de_sudku.Form3.resources
+C:\Users\Isacc\Desktop\ \Adsudoku\Sudoku.Falta.Puntuación\Proyecto de sudku\obj\Debug\Proyecto_de_sudku.Form4.resources
+C:\Users\Isacc\Desktop\ \Adsudoku\Sudoku.Falta.Puntuación\Proyecto de sudku\obj\Debug\Proyecto_de_sudku.Form5.resources
+C:\Users\Isacc\Desktop\ \Adsudoku\Sudoku.Falta.Puntuación\Proyecto de sudku\obj\Debug\Proyecto_de_sudku.Form6.resources
+C:\Users\Isacc\Desktop\ \Adsudoku\Sudoku.Falta.Puntuación\Proyecto de sudku\obj\Debug\Proyecto_de_sudku.Form7.resources
+C:\Users\Isacc\Desktop\ \Adsudoku\Sudoku.Falta.Puntuación\Proyecto de sudku\obj\Debug\Proyecto_de_sudku.Properties.Resources.resources
+C:\Users\Isacc\Desktop\ \Adsudoku\Sudoku.Falta.Puntuación\Proyecto de sudku\obj\Debug\Proyecto de sudku.csproj.GenerateResource.cache
+C:\Users\Isacc\Desktop\ \Adsudoku\Sudoku.Falta.Puntuación\Proyecto de sudku\obj\Debug\Proyecto de sudku.csproj.CoreCompileInputs.cache
+C:\Users\Isacc\Desktop\ \Adsudoku\Sudoku.Falta.Puntuación\Proyecto de sudku\obj\Debug\Proyecto de sudku.exe
+C:\Users\Isacc\Desktop\ \Adsudoku\Sudoku.Falta.Puntuación\Proyecto de sudku\obj\Debug\Proyecto de sudku.pdb
+C:\Users\Isacc\Desktop\ \Adsudoku\Sudoku.Falta.Puntuación\Proyecto de sudku\obj\Debug\Proyecto_de_sudku.Form8.resources
+C:\Users\Isacc\Desktop\ \Adsudoku\Sudoku.Falta.Puntuación\Proyecto de sudku\obj\Debug\Proyecto_de_sudku.Form9.resources
+C:\Users\Isacc\Desktop\ \Adsudoku\versión definitiva\Sudoku.Falta.Puntuación\Proyecto de sudku\bin\Debug\.wav
+C:\Users\Isacc\Desktop\ \Adsudoku\versión definitiva\Sudoku.Falta.Puntuación\Proyecto de sudku\bin\Debug\paper.wav.wav
+C:\Users\Isacc\Desktop\ \Adsudoku\versión definitiva\Sudoku.Falta.Puntuación\Proyecto de sudku\bin\Debug\SadTrumpet.wav.wav
+C:\Users\Isacc\Desktop\ \Adsudoku\versión definitiva\Sudoku.Falta.Puntuación\Proyecto de sudku\bin\Debug\Victoria.wav.wav
+C:\Users\Isacc\Desktop\ \Adsudoku\versión definitiva\Sudoku.Falta.Puntuación\Proyecto de sudku\bin\Debug\Proyecto de sudku.exe.config
+C:\Users\Isacc\Desktop\ \Adsudoku\versión definitiva\Sudoku.Falta.Puntuación\Proyecto de sudku\bin\Debug\Proyecto de sudku.exe
+C:\Users\Isacc\Desktop\ \Adsudoku\versión definitiva\Sudoku.Falta.Puntuación\Proyecto de sudku\bin\Debug\Proyecto de sudku.pdb
+C:\Users\Isacc\Desktop\ \Adsudoku\versión definitiva\Sudoku.Falta.Puntuación\Proyecto de sudku\obj\Debug\Proyecto de sudku.csproj.AssemblyReference.cache
+C:\Users\Isacc\Desktop\ \Adsudoku\versión definitiva\Sudoku.Falta.Puntuación\Proyecto de sudku\obj\Debug\Proyecto de sudku.exe.config
+C:\Users\Isacc\Desktop\ \Adsudoku\versión definitiva\Sudoku.Falta.Puntuación\Proyecto de sudku\obj\Debug\Proyecto_de_sudku.Form1.resources
+C:\Users\Isacc\Desktop\ \Adsudoku\versión definitiva\Sudoku.Falta.Puntuación\Proyecto de sudku\obj\Debug\Proyecto_de_sudku.Form2.resources
+C:\Users\Isacc\Desktop\ \Adsudoku\versión definitiva\Sudoku.Falta.Puntuación\Proyecto de sudku\obj\Debug\Proyecto_de_sudku.Form3.resources
+C:\Users\Isacc\Desktop\ \Adsudoku\versión definitiva\Sudoku.Falta.Puntuación\Proyecto de sudku\obj\Debug\Proyecto_de_sudku.Form4.resources
+C:\Users\Isacc\Desktop\ \Adsudoku\versión definitiva\Sudoku.Falta.Puntuación\Proyecto de sudku\obj\Debug\Proyecto_de_sudku.Form5.resources
+C:\Users\Isacc\Desktop\ \Adsudoku\versión definitiva\Sudoku.Falta.Puntuación\Proyecto de sudku\obj\Debug\Proyecto_de_sudku.Form6.resources
+C:\Users\Isacc\Desktop\ \Adsudoku\versión definitiva\Sudoku.Falta.Puntuación\Proyecto de sudku\obj\Debug\Proyecto_de_sudku.Form7.resources
+C:\Users\Isacc\Desktop\ \Adsudoku\versión definitiva\Sudoku.Falta.Puntuación\Proyecto de sudku\obj\Debug\Proyecto_de_sudku.Form8.resources
+C:\Users\Isacc\Desktop\ \Adsudoku\versión definitiva\Sudoku.Falta.Puntuación\Proyecto de sudku\obj\Debug\Proyecto_de_sudku.Form9.resources
+C:\Users\Isacc\Desktop\ \Adsudoku\versión definitiva\Sudoku.Falta.Puntuación\Proyecto de sudku\obj\Debug\Proyecto_de_sudku.Properties.Resources.resources
+C:\Users\Isacc\Desktop\ \Adsudoku\versión definitiva\Sudoku.Falta.Puntuación\Proyecto de sudku\obj\Debug\Proyecto de sudku.csproj.GenerateResource.cache
+C:\Users\Isacc\Desktop\ \Adsudoku\versión definitiva\Sudoku.Falta.Puntuación\Proyecto de sudku\obj\Debug\Proyecto de sudku.csproj.CoreCompileInputs.cache
+C:\Users\Isacc\Desktop\ \Adsudoku\versión definitiva\Sudoku.Falta.Puntuación\Proyecto de sudku\obj\Debug\Proyecto de sudku.exe
+C:\Users\Isacc\Desktop\ \Adsudoku\versión definitiva\Sudoku.Falta.Puntuación\Proyecto de sudku\obj\Debug\Proyecto de sudku.pdb
+C:\Users\Isacc\Desktop\ \Adsudoku\versión definitiva\Sudoku.Falta.Puntuación\Proyecto de sudku\bin\Debug\Proyecto de sudku.exe.manifest
+C:\Users\Isacc\Desktop\ \Adsudoku\versión definitiva\Sudoku.Falta.Puntuación\Proyecto de sudku\bin\Debug\Proyecto de sudku.application
+C:\Users\Isacc\Desktop\ \Adsudoku\versión definitiva\Sudoku.Falta.Puntuación\Proyecto de sudku\obj\Debug\Proyecto de sudku.exe.manifest
+C:\Users\Isacc\Desktop\ \Adsudoku\versión definitiva\Sudoku.Falta.Puntuación\Proyecto de sudku\obj\Debug\Proyecto de sudku.application
